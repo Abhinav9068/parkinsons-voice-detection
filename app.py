@@ -30,3 +30,21 @@ if st.button("Predict"):
     for f in features:
         if not (bundle["mins"][f] <= values[f] <= bundle["maxs"][f]):
             st.caption(f"Note: {f} is outside the training range, so the prediction is less reliable.")
+
+st.divider()
+st.subheader("How reliable is this model?")
+st.write(
+    "A single prediction has no AUC or ROC curve. Those come from testing on "
+    "people the model never saw (cross-validation split by person)."
+)
+
+c1, c2 = st.columns(2)
+c1.metric("ROC-AUC (approx.)", "0.83")
+c2.metric("Balanced accuracy (approx.)", "0.71")
+
+st.image("performance.png", caption="Out-of-fold results, 32 people, subject-wise CV")
+st.caption(
+    "Metrics above average 5 repeated CV runs. The plot pools predictions, so "
+    "its numbers differ slightly (AUC 0.84, balanced accuracy 0.69). "
+    "Only 8 healthy people were available, so treat all of these as rough."
+)
