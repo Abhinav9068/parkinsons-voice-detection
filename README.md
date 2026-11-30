@@ -36,6 +36,8 @@ Balanced accuracy about 0.71, specificity about 0.63, recall about 0.78, ROC-AUC
 ## Run the demo
     pip install -r requirements.txt
     python -m streamlit run app.py
+    ![App demo](app_screenshot1.png)
+    ![App demo](app_screenshot2.png)
 
 ## Data
 Little et al., UCI Machine Learning Repository, Parkinson's Dataset.
