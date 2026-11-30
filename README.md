@@ -23,6 +23,7 @@ Evaluating by subject (no person in both sets) gave much lower, more honest scor
 
 ## Results (subject-wise CV)
 Balanced accuracy about 0.71, specificity about 0.63, recall about 0.78, ROC-AUC about 0.83.
+![Model performance](performance.png)
 
 ## Limitations
 - Only 32 people (8 healthy), so each person is about 3% of the data
